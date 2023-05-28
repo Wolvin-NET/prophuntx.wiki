@@ -10,7 +10,7 @@ A Quick Guide when interacting the Prop Hunt X Menu. All Settings and Gameplay R
 2. Click "[Prop Hunt Menu]" button
 3. The Prop Hunt Settings & Menu appeared.
 
-![How to Access Prop Hunt Menu](/assets/how_to_open.jpg)
+![How to Access Prop Hunt Menu](assets/how_to_open.jpg)
 
 ## Table of Contents
 
@@ -51,14 +51,14 @@ This menu contains information about donation.
 
 ### 1. Help & Guide
 
-![Help & Guide Section](/assets/1_help_menu.jpg)
+![Help & Guide Section](assets/1_help_menu.jpg)
 
 Help window was intended to show the player a tutorial on how to play Prop Hunt X2Z and introduces it's features. It also provides
 an additional button for showing Server's ULX Motd and Rules.
 
 ### 2. Player Settings
 
-![Player Settings Section](/assets/2_player_settings.jpg)
+![Player Settings Section](assets/2_player_settings.jpg)
 
 #### Language and Key Bindings
 
@@ -102,7 +102,7 @@ Toggle visibility to show how many team players alive remainings in active round
 
 ### 3. Server Admin & Game Mode Settings
 
-![Admin & Server related settings Section](/assets/3_admin_settings.jpg)
+![Admin & Server related settings Section](assets/3_admin_settings.jpg)
 
 #### Force Language Overrides
 
@@ -284,7 +284,7 @@ Allow any specific teams to pick up objects. `[0]` = Dont Allow, `[1]` Hunters O
 
 ### 4. MapVote Settings
 
-![MapVote Section](/assets/5_mapvotes.jpg)
+![MapVote Section](assets/5_mapvotes.jpg)
 
 Here you can configure the Integrated MapVote system.
 
@@ -310,7 +310,7 @@ Or use `ulx map_vote` or `ulx unmap_vote` if you use ULX Admin Mod.
 
 ### 5. Player Skins & Model Browser
 
-![Model Settings](/assets/4_model_settings.jpg)
+![Model Settings](assets/4_model_settings.jpg)
 
 This section allows you to set your custom player models provided from the server and you can choose anything from here.
 
@@ -321,7 +321,7 @@ This section allows you to set your custom player models provided from the serve
 
 ### 6. Enhanced Plus Settings
 
-![Enhanced Plus Section](/assets/10_enhanced_plus.jpg)
+![Enhanced Plus Section](assets/10_enhanced_plus.jpg)
 
 Here you can configure any additional settings such as Integrated Unstuck, Team Rotation, and others related settings from Enhanced Plus.
 
@@ -354,7 +354,7 @@ A list of alive hunters ready to be forced as a Prop. Double click them to apply
 
 ### 7. Group & Access Settings
 
-![Group & Access Section](/assets/9_group_access.jpg)
+![Group & Access Section](assets/9_group_access.jpg)
 
 Here you can configure which group can access the 'Admin Settings' and which group to disallow Voice Muted in Player Muting Section.
 
@@ -362,7 +362,7 @@ Do Note that User is always mute-able, while certain of default admins are not m
 
 ### 8. About PH:X
 
-![About & Info](/assets/6_about_info.jpg)
+![About & Info](assets/6_about_info.jpg)
 
 This menu shows several information about the gamemode that installed on the server, along with the contributors and other informations.
 
@@ -371,13 +371,13 @@ check the updates periodically.
 
 ### 9. Player Mutes
 
-![Player Mutes](/assets/8_player_mutes.jpg)
+![Player Mutes](assets/8_player_mutes.jpg)
 
 You can toggle mute player's voice in this section. Simply just click on the speaker icon to toggle mute or unmute.  
 
 ### 10. Plugins
 
-![Plugins](/assets/7_plugins.jpg)
+![Plugins](assets/7_plugins.jpg)
 
 ### 1. Prop Menu (Prop Chooser) Plugin
 
@@ -485,6 +485,6 @@ Whether server sets the halo effect, Toggle visibility of glowing effect for the
 
 ### 11. Donate Section
 
-![Donate Section](/assets/0_donation_menu.jpg)
+![Donate Section](assets/0_donation_menu.jpg)
 
 This section shows the Donation Link options for Prop Hunt: X Development.
