@@ -1,10 +1,11 @@
 Prop Hunt: X also have additional hooks to provide more flexibility when customizing the gamemode.
 
-Realm Legend:
-🔵 Server
+Realm Legend:  
+🔵 Server  
 🟠 Client
 
 ### `PH_AddSplashHelpButton`
+Realm: 🟠 Client
 Usage: Used to add new Selection Button on Screen Splash menu (F1 Menu)
 
 Args:
