@@ -20,7 +20,7 @@ Prop Hunt X/X2Z is a gamemode from a continuation project from Prop Hunt: Enhanc
 
 ### Installing & Downloading
 
-⚠ **IMPORTANT: Installing Prop Hunt X requires you to uninstall other modification version of Prop Hunt (e.g: Prop Hunt Classic, Enhanced, Enhanced Plus, etc) otherwise the gamemode will stop from functioning.** A (Temporary) list of incompatible addons can be found here: https://gmodgameservers.com/wiki/prophuntx/#0_QuickFix/Clients_Error_when_Joining+Clients_Error_when_Joining
+⚠ **IMPORTANT: Installing Prop Hunt X requires you to uninstall other modification version of Prop Hunt (e.g: Prop Hunt Classic, Enhanced, Enhanced Plus, etc) otherwise the gamemode will stop from functioning.** Go to 'Incompatible Addons' below for more information.
 
 **Steam Workshop**
 https://steamcommunity.com/sharedfiles/filedetails/?id=2176546751
