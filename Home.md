@@ -30,4 +30,4 @@ You can use a download method from [This Page](https://gmodgameservers.com/proph
 
 ### Incompatible Addons
 Currently, there were several incompatible addons that can break the gamemode. This is mostly to "Prop Hunt" Gamemode Addon that installed in your Garry's Mod.  
-To see list of incompatible addons, please head to [Incompatible Addons](/Incompatible Addons.md) page.
+To see list of incompatible addons, please head to [Incompatible Addons](Incompatible Addons) page.
