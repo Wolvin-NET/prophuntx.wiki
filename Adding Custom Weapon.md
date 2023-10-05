@@ -51,16 +51,16 @@ This is alternative version for giving weapons that every hunter respawn, the we
 Same as above, open the following file `sv_hunter_weapons.lua` and paste the following code (make sure the file is empty!) :
 ```lua
 -- Here's the better version for Random Loadouts, plus with their additional ammo given on spawn
-local LoadoutList = {
+local LoadoutList = {	-- Configure your loadouts here!
 	[1]	= { 
 		{ weapon = "mg_mike4", 		ammo = { 32, "ar2"	  } },
 		{ weapon = "mg_m9", 		ammo = { 90, "smg1"	  } },
-		{ weapon = "tfa_dod_nambu", ammo = {100, "pistol" } },
+		{ weapon = "tfa_dod_nambu",	ammo = {100, "pistol" } },
 	},
 	[2]	= { 
 		{ weapon = "weapon_ar2", 	ammo = { 32, "ar2"	  } },
 		{ weapon = "weapon_mp5",	ammo = { 90, "smg1"	  } },
-		{ weapon = "weapon_deagle", ammo = {100, "357" 	  } },
+		{ weapon = "weapon_deagle",	ammo = {100, "357" 	  } },
 	},
 	--[[ Example codes
 	===> To get all default weapon Ammo Types: https://wiki.facepunch.com/gmod/Default_Ammo_Types
@@ -72,6 +72,8 @@ local LoadoutList = {
 	},
 	]]
 }
+
+--!! Do not touch unless if you're know what you're doing !!--
 
 local function GiveWeapon( ply )
 	-- Randomly select weapons for loadout
@@ -93,20 +95,20 @@ end)
 ```
 
 **Further Explanations**  
-To adds weapons, simply copy from following example table:
+To adds weapons, simply copy from following example table from above:
 ```lua
-	[3]	= { 
-		{ weapon = "<weapon_name>",	ammo = { <amount>, "<ammo type>" } },
-	},
+[3]	= { 
+	{ weapon = "<weapon_name>",	ammo = { <amount>, "<ammo type>" } },
+},
 ```
 and adds as many weapons as you want.  
 
 **Fields explanation**  
 `weapon` : weapon class name to be given. (e.g: `weapon_ak47`)  
-`ammo`   : Optional, adds additional ammo. The two fields is required (e.g `{ 99, "ar2" }` ) otherwise error will occurs. If the weapon shares similar ammo, you just leave it blank.
+`ammo`   : Optional, adds additional ammo. The two fields is required (e.g `{ 99, "ar2" }` ) otherwise error will occurs. If the weapon shares similar ammo, just leave it blank without adding `ammo={ ... }`
 
-All done, Restart your map.
+All done, and restart your map.
 
-### Last Thing
+### Last Thing to note
 Currently this is the only way to add weapons for Hunters in Prop Hunt: X. This doesn't work on Non-Prop Hunt: X gamemodes as they have different method of giving weapons.
 In Later version, there will be a GUI addon to manage weapon easier. Make sure to not forget when editing tables do not forget the quotation marks (`"`) and commas (`,`) when editing them!
