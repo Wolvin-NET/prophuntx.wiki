@@ -62,14 +62,23 @@ local LoadoutList = {	-- Configure your loadouts here!
 		{ weapon = "weapon_mp5",	ammo = { 90, "smg1"	  } },
 		{ weapon = "weapon_deagle",	ammo = {100, "357" 	  } },
 	},
+	[3]	= { 
+		{ weapon = "weapon_stunstick" 	},	-- no ammo
+		{ weapon = "tfa_rpg_rocket",	ammo = {3, "rpg_rounds"} },
+		{ weapon = "weapon_crossbow",	ammo = {5, "XBowbolt"  } },
+		{ weapon = "weapon_tf2_pan" 	},	-- no ammo
+		{ weapon = "weapon_smg1" 		},  -- no ammo
+	},
 	--[[ Example codes
 	===> To get all default weapon Ammo Types: https://wiki.facepunch.com/gmod/Default_Ammo_Types
-	[3]	= { 
+	[4]	= { 
 		{ weapon = "<weapon_name>",	ammo = { <amount>, "<ammo type>" } },
 	},
-	[4]	= { 
+	[5]	= { 
 		{ weapon = "weapon_ak47",	ammo = { 60, "ar2" } },
+		{ weapon = "weapon_m4a1"	}, -- without ammo, optional
 	},
+	-- ... add more here
 	]]
 }
 
@@ -97,7 +106,7 @@ end)
 **Further Explanations**  
 To adds weapons, simply copy from following example table from above:
 ```lua
-[3]	= { 
+[4]	= { 
 	{ weapon = "<weapon_name>",	ammo = { <amount>, "<ammo type>" } },
 },
 ```
@@ -111,4 +120,5 @@ All done, and restart your map.
 
 ### Last Thing to note
 Currently this is the only way to add weapons for Hunters in Prop Hunt: X. This doesn't work on Non-Prop Hunt: X gamemodes as they have different method of giving weapons.
-In Later version, there will be a GUI addon to manage weapon easier. Make sure to not forget when editing tables do not forget the quotation marks (`"`) and commas (`,`) when editing them!
+In Later version, there will be a GUI addon to manage weapon easier.  
+Make sure not to forget about quotation marks (`"`) and commas (`,`) when editing them!
