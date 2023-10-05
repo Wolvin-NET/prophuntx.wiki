@@ -1,17 +1,17 @@
-### [Home & Introduction](https://github.com/Wolvin-NET/prophuntx/wiki)
+**[Home & Introduction](https://github.com/Wolvin-NET/prophuntx/wiki)**
 * [Installation](https://github.com/Wolvin-NET/prophuntx/wiki#installing--downloading)
 * [Incompatibility](https://github.com/Wolvin-NET/prophuntx/wiki#incompatible-addons)
 
-### Help & Interface
+**Help & Interface**
 * [Prop Hunt Menu guide](https://github.com/Wolvin-NET/prophuntx/wiki/Settings-Menu-Guide)
 
-### Customization
+**Customization**
 * [Adding Custom Taunts](https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Taunts)
 * [Adding Custom Weapons](https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Weapon)
 * [ConVars & Console Commands](https://github.com/Wolvin-NET/prophuntx/wiki/Console-Variables)
 
-### Known Issues
+**Known Issues**
 * [Addons Conflict](https://github.com/Wolvin-NET/prophuntx/wiki/Incompatible-Addons)
 
-### Developer
+**Developer**
 * [Gamemode Hooks](https://github.com/Wolvin-NET/prophuntx/wiki/Hooks)
