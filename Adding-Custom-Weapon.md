@@ -10,7 +10,7 @@ Instead of having to modify in game, I highly suggest to use this "external" scr
 ⚠ Currently it's impossible to add weapons for **Props** but I highly suggest to use LPS weapon addons instead:
 https://github.com/Wolvin-NET/prophuntx-lps-weapons (also example scripts are provided here)
 
-## New Method (Using Hook) - Only on \*\*Revision 09.01.2023\*\*
+## New Method (Using Hook) - Only on \*\*Revision 09.01.2024\*\*
 1. Go to your Garry's Mod Main server folder and navigate to `garrysmod/lua/autorun/server` folder. (Multiplayer/LAN Game is the same thing)
 2. Create a new file called `ph_custom_weapons.lua` inside the `garrysmod/lua/autorun/server` folder.
 3. You can paste these code and use which weapon spawning method do you like. You can toggle config `SpawnRandomLoadout = true <or> false` and `KeepDefaultWeapon = true <or> false` in the code.
