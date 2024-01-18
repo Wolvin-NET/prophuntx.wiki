@@ -9,7 +9,7 @@
 * [Adding Custom Taunts](https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Taunts)
 * [Adding Custom Weapons](https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Weapon)
 * [ConVars & Console Commands](https://github.com/Wolvin-NET/prophuntx/wiki/Console-Variables)
-* [Team Options & BlindTime Respawn](https://github.com/Wolvin-NET/prophuntx/wiki/Team-Options)
+* [Team Options & BlindTime Respawn](https://github.com/Wolvin-NET/prophuntx/wiki/Team-Options-&-BlindFold-Respawn)
 
 **Known Issues**
 * [Addons Conflict](https://github.com/Wolvin-NET/prophuntx/wiki/Incompatible-Addons)
