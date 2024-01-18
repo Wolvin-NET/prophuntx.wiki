@@ -61,7 +61,7 @@ hook.Add("PH_CustomPlayermdlButton", "PHX_OverrideToDonatorPanel", function( Pan
 	-- your advanced label properties here...
 end)
 ```
-TODO: More client side UI Hooks here ⚠WARNING: Some client Menu UI Hooks will become deprecated on next update. Wolvin is currently changing it's method to be more friendly.
+TODO: More client side UI Hooks here ⚠WARNING: Some client Menu UI Hooks may become deprecated on next update.
 
 ## Lucky Balls & Devil Crystals
 
@@ -96,6 +96,17 @@ end )
 ```
 
 ## Gamemode Events Specific
+
+### `PH_OnHunterLoadOut`
+Realm: 🔵 Server
+
+Usage: Override or Adds Hunter's Weapon Loadout
+
+Args:
+- player `Ply`: Player whose are Hunter
+
+Example:
+https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Weapon
 
 ### `PH_OnFakePropKilled`
 Realm: 🔵 Server
@@ -216,11 +227,10 @@ Args:
 Realm: 🔵 Server
 
 Usage: Called Before the Round Starts.  
-⚠ BUG: the `RoundNumber` argument is actually not `GetGlobalInt('RoundNumber')`, however it just a indicator for `ph_swap_teams_every_round` ConVar if it was enabled (1) or not (0). This will be fixed in future revision update.
 
 Args:
-- number `RoundNumber`: Wether or not the Swap is Enabled. ℹ Revision ??.??.??: Changed to actual Round Number.
-- boolean `SwapActive: ℹ Added on Revision ??.??.??: Wether or not Swap Team is Enabled, as an Indicator.
+- number `RoundNumber`: Wether or not the Swap is Enabled. ℹ Revision 19.01.24: Changed to actual Round Number.
+- boolean `SwapActive: ℹ Added on Revision 19.01.24: Wether or not Swap Team is Enabled, as an Indicator.
 
 ### `PH_OnRoundEnd`
 Realm: 🔵 Server
