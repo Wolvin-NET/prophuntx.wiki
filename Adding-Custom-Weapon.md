@@ -6,11 +6,14 @@ Adding custom weapons is fairly easy for hunters.
 
 Instead of having to modify in game, I highly suggest to use this "external" script to avoid game from breaking.
 
-⚠ Currently I also making a new addon `Prop Hunt X2Z Weapon Manager` and should be available very soon  
 ⚠ Currently it's impossible to add weapons for **Props** but I highly suggest to use LPS weapon addons instead:
 https://github.com/Wolvin-NET/prophuntx-lps-weapons (also example scripts are provided here)
 
-## New Method (Using Hook) - Only on \*\*Revision 09.01.2024\*\*
+## New Method #1: Using Hunter Loadout Editor
+Use PH:X2Z Plugin to modify Hunter's Loadout:
+https://steamcommunity.com/sharedfiles/filedetails/?id=3141486825
+
+## New Method #2: (Using Hook) - Only on \*\*Revision 09.01.2024+\*\*
 1. Go to your Garry's Mod Main server folder and navigate to `garrysmod/lua/autorun/server` folder. (Multiplayer/LAN Game is the same thing)
 2. Create a new file called `ph_custom_weapons.lua` inside the `garrysmod/lua/autorun/server` folder.
 3. You can paste these code and use which weapon spawning method do you like. You can toggle config `SpawnRandomLoadout = true <or> false` and `KeepDefaultWeapon = true <or> false` in the code.
