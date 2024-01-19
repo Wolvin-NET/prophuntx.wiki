@@ -10,6 +10,7 @@
 * [Adding Custom Weapons](https://github.com/Wolvin-NET/prophuntx/wiki/Adding-Custom-Weapon)
 * [ConVars & Console Commands](https://github.com/Wolvin-NET/prophuntx/wiki/Console-Variables)
 * [Team Options & BlindTime Respawn](https://github.com/Wolvin-NET/prophuntx/wiki/Team-Options-&-BlindFold-Respawn)
+* [Custom Map Voting](https://github.com/Wolvin-NET/prophuntx/wiki/Custom-Map-Voting)
 
 **Known Issues**
 * [Addons Conflict](https://github.com/Wolvin-NET/prophuntx/wiki/Incompatible-Addons)
